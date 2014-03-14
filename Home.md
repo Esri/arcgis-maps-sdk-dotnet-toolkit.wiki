@@ -18,7 +18,7 @@ WPF supports broader namespace registration and you can use the same prefix you 
   xmlns:esri="http://schemas.esri.com/arcgis/runtime/2013" 
 ```
 
-<i>Note: Some of the following examples assumes an ArcGIS map view control named 'MyMapView' containing an ArcGIS map named 'MyMap' is present.</i>
+<i>Note: Some of the following examples assumes an ArcGIS map view control named 'MyMapView' is present.</i>
 
 - [Legend - Displays a legend for a set of layers in your map.](Legend-Control)
 - [Attribution - Displays copyright/attribution information for layers in your map.](Attribution-Control)
