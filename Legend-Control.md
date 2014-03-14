@@ -2,7 +2,7 @@ Set the `Layers` property to the collection of layers you want to show legend fo
 If you only want to display layers that are visible at the current scale range, also set the `Scale` property. Set this to 'NaN' (or don't set it) to avoid filtering by layer scale visibility.
 Both of these properties are available for binding directly from the map and the map view. Example:
 ```xml
-  <esriTK:Legend Layers="{Binding Layers, ElementName=MyMapView}" 
+  <esriTK:Legend Layers="{Binding Map.Layers, ElementName=MyMapView}" 
     Scale="{Binding Scale, ElementName=MyMapView}" />
 ```
 Other useful properties:
