@@ -1,5 +1,3 @@
-- [Building the Toolkit](Build)
-
 ## Controls
 
 Once a reference to the ArcGIS Toolkit is made in a project, register the xmlns namespace in the `Page` or `UserControl` where you want to use a Toolkit control:
