@@ -11,5 +11,5 @@ If you only want to display attribution for layers that are visible at the curre
 For a support of layers with attribution depending on the current extent and scale also set the `Extent` property.
 ```xml
   <esriTK:Attribution Layers="{Binding Map.Layers, ElementName=MyMapView}" 
-    Scale={Binding Scale, ElementName=MyMapView} 
-    Extent={Binding Extent, ElementName=MyMapView} />
+    Scale="{Binding Scale, ElementName=MyMapView}" 
+    Extent="{Binding Extent, ElementName=MyMapView}" />
