@@ -1,3 +1,15 @@
+## ArcGIS Runtime SDK for .NET
+
+Two concurrent and supported versions of ArcGIS Runtime SDK are now available: 100.x and 10.2.x:
+
+- [100.x (current version)](https://developers.arcgis.com/net/latest/)
+- [10.2.x (previous version)](https://developers.arcgis.com/net/10-2/)
+
+Resources for ArcGIS Runtime SDK for .NET Toolkit v10.2.7.1234:
+
+- [NuGet Package] (https://www.nuget.org/packages/Esri.ArcGISRuntime.Toolkit/10.2.7.1234)
+- [Release Source Code](https://github.com/Esri/arcgis-toolkit-dotnet/releases/tag/v10.2.7)
+
 ## Controls
 
 Once a reference to the ArcGIS Toolkit is made in a project, register the xmlns namespace in the `Page` or `UserControl` where you want to use a Toolkit control:
