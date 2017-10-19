@@ -7,7 +7,7 @@ Two concurrent and supported versions of ArcGIS Runtime SDK are now available: 1
 
 Resources for ArcGIS Runtime SDK for .NET Toolkit v10.2.7.1234:
 
-- [NuGet Package] (https://www.nuget.org/packages/Esri.ArcGISRuntime.Toolkit/10.2.7.1234)
+- [NuGet Package](https://www.nuget.org/packages/Esri.ArcGISRuntime.Toolkit/10.2.7.1234)
 - [Release Source Code](https://github.com/Esri/arcgis-toolkit-dotnet/releases/tag/v10.2.7)
 
 ## Controls
